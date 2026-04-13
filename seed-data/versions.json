@@ -1,0 +1,5 @@
+[
+  {"id": "v1", "file": "atlas-base.md", "label": "Base (current published document)"},
+  {"id": "v2", "file": "atlas-draft.md", "label": "Initial draft for review"},
+  {"id": "v3", "file": "atlas-proposed.md", "label": "Revised after stakeholder feedback"}
+]

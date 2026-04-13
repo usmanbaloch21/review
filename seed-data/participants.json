@@ -1,0 +1,11 @@
+[
+  {"id": "editor", "type": "internal"},
+  {"id": "reviewer-a", "type": "internal"},
+  {"id": "reviewer-b", "type": "internal"},
+  {"id": "reviewer-c", "type": "internal"},
+  {"id": "reviewer-d", "type": "internal"},
+  {"id": "stakeholder-a", "type": "external"},
+  {"id": "stakeholder-b", "type": "external"},
+  {"id": "stakeholder-c", "type": "external"},
+  {"id": "stakeholder-d", "type": "external"}
+]

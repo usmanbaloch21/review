@@ -128,3 +128,29 @@
     @apply font-sans;
   }
 }
+
+/* Review-specific tokens */
+:root {
+  --diff-insert-bg: oklch(0.95 0.05 145);
+  --diff-insert-text: oklch(0.3 0.1 145);
+  --diff-delete-bg: oklch(0.95 0.05 25);
+  --diff-delete-text: oklch(0.35 0.1 25);
+  --heat-low: oklch(0.92 0.02 90);
+  --heat-medium: oklch(0.88 0.08 65);
+  --heat-high: oklch(0.85 0.12 40);
+  --resolved-bg: oklch(0.95 0.03 160);
+  --resolved-text: oklch(0.4 0.08 160);
+  --unresolved-bg: oklch(0.93 0.04 55);
+  --unresolved-text: oklch(0.4 0.1 55);
+}
+
+/* Author color palette — deterministic, distinguishable */
+.author-editor { --author-color: oklch(0.55 0.15 250); }
+.author-reviewer-a { --author-color: oklch(0.55 0.15 170); }
+.author-reviewer-b { --author-color: oklch(0.55 0.15 310); }
+.author-reviewer-c { --author-color: oklch(0.55 0.15 130); }
+.author-reviewer-d { --author-color: oklch(0.55 0.12 200); }
+.author-stakeholder-a { --author-color: oklch(0.55 0.15 30); }
+.author-stakeholder-b { --author-color: oklch(0.55 0.15 60); }
+.author-stakeholder-c { --author-color: oklch(0.55 0.15 350); }
+.author-stakeholder-d { --author-color: oklch(0.55 0.12 90); }

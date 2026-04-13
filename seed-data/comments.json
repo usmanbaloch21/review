@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "c-001",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-04T04:09:04.514Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-a Want to take a look?",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-002",
+    "author": "reviewer-a",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-04T11:20:01.254Z",
+    "version": "v2",
+    "line": null,
+    "body": "Long time since we had some of these edits editor!! I left a lot of comments below.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-003",
+    "author": "reviewer-a",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-04T19:34:32.155Z",
+    "version": "v2",
+    "line": null,
+    "body": "I miss the review tool when looking at this kind of edit. I think the draft is okay. I do think we can demand a lot more of the delegates, especially that they give a proper voting explanation (even more so for level 1 and 2 delegates). But not sure if we need some more proper \"education\" for the ADs. We require them to understand the implications and we are also expecting them to actually validate spells. In some way we treat them as employees but we are not really giving them the tool to do their \"job\". Anyway, good work on getting the draft together editor.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-004",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-04T19:41:50.893Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-a Agree with your overall point and I think there is more coming in that direction.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-005",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-04T19:42:00.842Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-b This is ready for your review.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-006",
+    "author": "reviewer-b",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-04T21:11:10.659Z",
+    "version": "v2",
+    "line": null,
+    "body": "I think it looks good editor, thank you! Pls see my one comment with suggested addition. Not necessary to get that out this week though, we can push forward with what we have.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-007",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-04T21:23:25.250Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-b Thanks! Addressed your comment below. reviewer-c Let's get this into the proposal.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-008",
+    "author": "reviewer-b",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-05T04:45:22.151Z",
+    "version": "v2",
+    "line": null,
+    "body": "Sorry editor I don't see your reply?",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-009",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-05T05:18:08.634Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-b See the Voting Estoppel Rule section -- An Aligned Delegate who votes in favor of a proposal is deemed to have read and understood the key governance implications of that proposal at the time of voting.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-010",
+    "author": "reviewer-c",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-05T20:43:58.132Z",
+    "version": "v2",
+    "line": null,
+    "body": "This has been added to the proposal. There's one outstanding question about doc location when you have a moment editor.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-011",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-06T04:30:21.291Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-c Thanks! Responded.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-012",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-11T17:36:13.490Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-b Could I get your opinion on this when you have the chance?\n\nThe perspective of stakeholder-a and stakeholder-b is that there basically shouldn't be a Tier 2 category.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-013",
+    "author": "reviewer-a",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-12T08:58:14.232Z",
+    "version": "v2",
+    "line": null,
+    "body": "editor I have done a new review, left a couple of comments.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-014",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-12T14:13:51.998Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-a Thank you!",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-015",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-12T21:43:29.782Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-c There is still one open comment on this but I would suggest getting it into the proposal so we are ahead of things for tomorrow.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-016",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-13T13:50:30.064Z",
+    "version": "v2",
+    "line": null,
+    "body": "reviewer-b Can you take a look at the stakeholder comment regarding Tier 2 breaches and let me know if you are okay with getting rid of that category? Would like to make the change and give stakeholder-a / stakeholder-b a chance to review so we can include in proposal today.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-017",
+    "author": "reviewer-b",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-13T23:08:53.842Z",
+    "version": "v2",
+    "line": null,
+    "body": "Hey editor, yes, I'm good with that. thank you!",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-018",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-13T23:32:02.645Z",
+    "version": "v3",
+    "line": null,
+    "body": "reviewer-b Great! Will update now.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-019",
+    "author": "editor",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-13T23:56:00.886Z",
+    "version": "v3",
+    "line": null,
+    "body": "reviewer-c Made some changes in this edit. Would you please carry over to proposal. reviewer-a and reviewer-d please review when you get the chance.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-020",
+    "author": "reviewer-d",
+    "thread_id": "thread-01",
+    "timestamp": "2026-02-14T00:45:23.324Z",
+    "version": "v3",
+    "line": null,
+    "body": "editor looks good per my understanding of the provided context.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-021",
+    "author": "editor",
+    "thread_id": "thread-02",
+    "timestamp": "2026-02-04T19:41:19.797Z",
+    "version": "v2",
+    "line": 134,
+    "body": "Not sure this makes sense. It is attractive to say \"you voted on this thing, how can you object to it now?\". However, with the way proposals are bundled together I think the most that we can really say is (1) you understood the key aspects of the proposal and (2) you thought the proposal was better, on balance, than the alternative.\n\nAt that point I'm not sure how much this adds beyond the voting communication requirement. It also creates a weird incentive to vote against / abstain from voting on proposals to avoid this rule.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-022",
+    "author": "reviewer-b",
+    "thread_id": "thread-02",
+    "timestamp": "2026-02-04T21:09:57.237Z",
+    "version": "v2",
+    "line": 134,
+    "body": "The estoppel rule is intended in part to really discourage the pattern of \"yes votes with boilerplate voting communications,\" which can result in situations where a delegate votes for something and later issues statements showing they misunderstood the nature of the outcome (fairly defined in the governing document). The voting communication rule doesn't fully cover this situation. We could add something that covers the edge case as an Action Tenet or Scenario -- encouraging substantive engagement where a delegate can concede incomplete understanding while still voting in favor for specific reasons. This would exempt them from the estoppel rule on that same point. Let's get it out there and keep iterating.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-023",
+    "author": "editor",
+    "thread_id": "thread-02",
+    "timestamp": "2026-02-04T21:15:34.359Z",
+    "version": "v2",
+    "line": 134,
+    "body": "Why don't we change it to say they have understood the key aspects of the proposal and subsequent statements that show that they don't are a breach?",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-024",
+    "author": "editor",
+    "thread_id": "thread-02",
+    "timestamp": "2026-02-04T21:21:26.124Z",
+    "version": "v2",
+    "line": 134,
+    "body": "Revised slightly to address.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-025",
+    "author": "reviewer-b",
+    "thread_id": "thread-02",
+    "timestamp": "2026-02-05T18:52:22.321Z",
+    "version": "v2",
+    "line": 134,
+    "body": "Looks good! Can we put on consideration that a Facilitator can issue warning for excessive Abstains given the nature of the Delegate role is to steward governance via active voting?",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-026",
+    "author": "editor",
+    "thread_id": "thread-02",
+    "timestamp": "2026-02-06T04:26:17.838Z",
+    "version": "v2",
+    "line": 134,
+    "body": "reviewer-b Drafted something here:\n\nExcessive Abstention (Core) - The Aligned Delegate role exists to provide active stewardship of Sky Governance. Abstaining is appropriate when an Aligned Delegate has a genuine conflict of interest or lacks sufficient expertise on a specialized matter, but abstaining should be the exception rather than the norm.\n\nSee what you think.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-027",
+    "author": "reviewer-a",
+    "thread_id": "thread-03",
+    "timestamp": "2026-02-06T11:58:53.247Z",
+    "version": "v2",
+    "line": 72,
+    "body": "reviewer-c this is a new document that the editor added sometime yesterday. I don't see it in the proposal. Can you please add it?",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-028",
+    "author": "reviewer-c",
+    "thread_id": "thread-03",
+    "timestamp": "2026-02-06T14:33:46.415Z",
+    "version": "v2",
+    "line": 72,
+    "body": "This is added now.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-029",
+    "author": "reviewer-a",
+    "thread_id": "thread-03",
+    "timestamp": "2026-02-06T14:45:03.801Z",
+    "version": "v2",
+    "line": 72,
+    "body": "Great, I am not sure if he did anymore updates in between. Might be worth doing a quick diff check?",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-030",
+    "author": "reviewer-c",
+    "thread_id": "thread-03",
+    "timestamp": "2026-02-06T15:07:26.116Z",
+    "version": "v2",
+    "line": 72,
+    "body": "Good call!",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-031",
+    "author": "editor",
+    "thread_id": "thread-03",
+    "timestamp": "2026-02-06T15:08:10.015Z",
+    "version": "v2",
+    "line": 72,
+    "body": "Should be the only change. This is also still waiting for review from reviewer-b.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-032",
+    "author": "reviewer-a",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T08:01:54.096Z",
+    "version": "v2",
+    "line": 86,
+    "body": "This awakens a lot of questions, how deep should this review be? Who needs to do it and how often? Is it okay that one Ranked Delegate does it per AD?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-033",
+    "author": "editor",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T16:34:59.018Z",
+    "version": "v2",
+    "line": 86,
+    "body": "Yeah. I don't know if we want to be more specific here. We could be really specific that like each RD has to do this many reviews and look at these things. I tend to think it is better to keep it open and leave the RDs some flexibility to raise things that they see as a recent high-profile case did but what do you think? What would you add here?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-034",
+    "author": "reviewer-a",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:20:11.655Z",
+    "version": "v2",
+    "line": 86,
+    "body": "I'm thinking about the practical enforcement question. Even under the current system, delegate vote explanations vary significantly in depth -- some rely on quite generic phrasing that wouldn't meet the standard we're describing. If we adopt this requirement, we need to be clear about what \"minimally compliant\" looks like, and probably set a transition period before enforcement begins. Otherwise, we risk a situation where the standard technically applies retroactively to voting behavior from before this policy existed. Who would determine that a particular explanation was insufficient? Could any community member raise that?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-035",
+    "author": "reviewer-a",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:22:50.072Z",
+    "version": "v2",
+    "line": 86,
+    "body": "I'd also want to define what happens if someone fails to report another person -- we need to be careful not to design something that creates perverse incentives or that puts delegates in an uncomfortable position of policing each other. There's also a consistency problem: the reviewer and the person being reviewed might have similar records. We should think through what \"failure to report\" actually looks like in practice.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-036",
+    "author": "editor",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:23:31.368Z",
+    "version": "v2",
+    "line": 86,
+    "body": "I think clearly the existing communications from all RDs is insufficient under the new standard.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-037",
+    "author": "reviewer-a",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:23:26.811Z",
+    "version": "v2",
+    "line": 86,
+    "body": "Yes, exactly.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-038",
+    "author": "reviewer-a",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:23:59.924Z",
+    "version": "v2",
+    "line": 86,
+    "body": "But I mean can I report an AD that they are not performing as they should lose their RD rank",
+    "status": "resolved"
+  },
+  {
+    "id": "c-039",
+    "author": "editor",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:24:49.611Z",
+    "version": "v2",
+    "line": 86,
+    "body": "I think we say they need to report to the Core Facilitator and if not it is a Tier 1 breach. What do we want to add to that?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-040",
+    "author": "editor",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:25:32.678Z",
+    "version": "v2",
+    "line": 86,
+    "body": "This document is about responsibility of RDs to review. So you aren't an RD, you aren't related to this. But if you think that a particular delegate's communications aren't sufficient under the new standard you can raise an allegation of misalignment against them just like any other Alignment Conserver as a community member.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-041",
+    "author": "reviewer-a",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:25:58.997Z",
+    "version": "v2",
+    "line": 86,
+    "body": "Yes, okay but say that the RD doesn't report and it is a Tier 1 breach, when would they lose their compensation?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-042",
+    "author": "editor",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T17:28:56.358Z",
+    "version": "v2",
+    "line": 86,
+    "body": "I don't think they would lose their compensation until they got derecognized. This is a Tier 1 violation so first private warning, then public, then you're out.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-043",
+    "author": "reviewer-a",
+    "thread_id": "thread-04",
+    "timestamp": "2026-02-04T18:00:27.194Z",
+    "version": "v2",
+    "line": 86,
+    "body": "Ah, okay. Yeah I see, the 3 strike thing",
+    "status": "resolved"
+  },
+  {
+    "id": "c-044",
+    "author": "reviewer-a",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T11:25:52.731Z",
+    "version": "v2",
+    "line": 78,
+    "body": "How can you do a late vote explanation? You vote in time and explain or you missed the deadline and you would be in breach of your voting requirements here?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-045",
+    "author": "editor",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T16:37:47.700Z",
+    "version": "v2",
+    "line": 78,
+    "body": "I think the explanation needs to be in some reasonable period of time after the vote. Like if I cast a vote in August last year I can't really go back and write an explanation of it now in February. We could add a concrete requirement for that. Maybe within one week of the vote being cast?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-046",
+    "author": "reviewer-a",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T17:28:45.664Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Okay, I would assume that they need to do their explanation when they cast their vote? At least there must be a restriction that the explanation can't be changed after the vote is over? Like for the polls it is Thursday 4 pm UTC. The Executive is a bit more in flux of course..",
+    "status": "resolved"
+  },
+  {
+    "id": "c-047",
+    "author": "editor",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T17:35:43.196Z",
+    "version": "v2",
+    "line": 78,
+    "body": "It seems like currently the ADs sometimes post their explanations after the vote is over, right?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-048",
+    "author": "reviewer-a",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T18:03:05.180Z",
+    "version": "v2",
+    "line": 78,
+    "body": "In practice the quality of explanations has been inconsistent -- some are substantive, others are quite generic. So a requirement probably makes sense. What should the deadline be? End of the week when the proposal was posted?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-049",
+    "author": "editor",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T18:05:26.567Z",
+    "version": "v2",
+    "line": 78,
+    "body": "I suggested within a week of casting their vote? I don't know. What do you think?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-050",
+    "author": "reviewer-a",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T19:00:57.488Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Where did you suggest one week? Sorry maybe I missed that document",
+    "status": "resolved"
+  },
+  {
+    "id": "c-051",
+    "author": "editor",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T19:01:33.151Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Just further up in this thread.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-052",
+    "author": "reviewer-a",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T19:18:02.543Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Aha okay. Yeah maybe to make it easy it could be the end of the week the proposal was posted. So it is clear for everyone and we don't have like one delegate voted on Monday and another on Tuesday so now we have two different timelines to look at. Also they could vote and then take it back and then vote again during the time the poll is open. So probably better to have a set deadline not dependent on when the vote was cast individually.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-053",
+    "author": "editor",
+    "thread_id": "thread-05",
+    "timestamp": "2026-02-04T19:20:02.316Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Let's move this discussion to the actual content addressing it above.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-054",
+    "author": "reviewer-a",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T07:39:06.969Z",
+    "version": "v2",
+    "line": 66,
+    "body": "I am a bit confused about this edit in general editor. Is the plan to have an additional voting requirement besides the ones we already have in the existing Atlas sections?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-055",
+    "author": "reviewer-a",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T07:40:47.587Z",
+    "version": "v2",
+    "line": 66,
+    "body": "If so maybe we need to specify that this is for all aligned delegates, so not only ranked delegates",
+    "status": "resolved"
+  },
+  {
+    "id": "c-056",
+    "author": "editor",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T16:28:10.767Z",
+    "version": "v2",
+    "line": 66,
+    "body": "That is only for Ranked Delegates, and it isn't an actual requirement that they do it, just a requirement for them to continue to keep that rank. This is for all Aligned Delegates and it is misaligned to not do it.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-057",
+    "author": "reviewer-a",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T17:13:57.582Z",
+    "version": "v2",
+    "line": 66,
+    "body": "So this effectively revives the question of whether inactive delegates should retain their status -- that's been debated before. Is the intent here that delegates must actively vote to remain recognized?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-058",
+    "author": "editor",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T17:37:55.039Z",
+    "version": "v2",
+    "line": 66,
+    "body": "It is up for discussion. This is logic I added. But if we are going to have requirements for ADs to communicate their votes and we are going to review their communications then I think we need to require the ADs to actually vote. Otherwise we push towards an equilibrium where ADs don't vote at all to avoid having to communicate and having their communications reviewed. But I don't know. Maybe that is okay and if you just sit there not voting you aren't causing any harm. What do you think?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-059",
+    "author": "reviewer-a",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T17:59:55.237Z",
+    "version": "v2",
+    "line": 66,
+    "body": "I think in one way good to keep the list of delegates up to date and have them all active. Keeps the delegated tokens also more correct to the active delegates.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-060",
+    "author": "editor",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T18:00:36.640Z",
+    "version": "v2",
+    "line": 66,
+    "body": "Okay.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-061",
+    "author": "reviewer-a",
+    "thread_id": "thread-06",
+    "timestamp": "2026-02-04T18:59:32.946Z",
+    "version": "v2",
+    "line": 66,
+    "body": "We can resolve",
+    "status": "resolved"
+  },
+  {
+    "id": "c-062",
+    "author": "reviewer-a",
+    "thread_id": "thread-07",
+    "timestamp": "2026-02-04T11:23:12.943Z",
+    "version": "v2",
+    "line": 51,
+    "body": "Is it correct with having 2 and 3 here? Because if I understand you correctly a Tier 3 will lead to immediate derecognition no matter if we are in the 90 day period or not. So maybe this should be Tier 1 and 2?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-063",
+    "author": "stakeholder-a",
+    "thread_id": "thread-08",
+    "timestamp": "2026-02-09T13:48:09.903Z",
+    "version": "v2",
+    "line": 86,
+    "body": "You could consider limiting this to Level 1 and Level 2 RDs -- as Level 3 RD status fluctuates daily, it may not be practical to expect RDs to maintain awareness of their status and their responsibilities here.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-064",
+    "author": "editor",
+    "thread_id": "thread-08",
+    "timestamp": "2026-02-10T17:22:36.808Z",
+    "version": "v2",
+    "line": 86,
+    "body": "I think this makes sense. Changed.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-065",
+    "author": "stakeholder-b",
+    "thread_id": "thread-08",
+    "timestamp": "2026-02-10T17:34:36.619Z",
+    "version": "v2",
+    "line": 86,
+    "body": "We may see less fluctuation in Level 3 status going forward, as many will lose AD status entirely after these changes. At that point, perhaps this responsibility could apply to Level 3 additionally.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-066",
+    "author": "editor",
+    "thread_id": "thread-08",
+    "timestamp": "2026-02-10T18:05:41.312Z",
+    "version": "v2",
+    "line": 86,
+    "body": "Yes. I think maybe better to start with Level 1 and Level 2 Ranked Delegates and then expand.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-067",
+    "author": "stakeholder-a",
+    "thread_id": "thread-08",
+    "timestamp": "2026-02-11T15:13:51.402Z",
+    "version": "v2",
+    "line": 86,
+    "body": "On what basis are we expecting ADs to lose their status after these changes?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-068",
+    "author": "stakeholder-b",
+    "thread_id": "thread-08",
+    "timestamp": "2026-02-11T15:27:33.068Z",
+    "version": "v2",
+    "line": 86,
+    "body": "I suspect that strengthening the requirements may result in some delegates choosing not to continue, particularly those who are not currently near Ranked status. This isn't necessarily a problem -- it may create room for more actively engaged participants. The key question is whether the transition creates undue disruption.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-069",
+    "author": "stakeholder-a",
+    "thread_id": "thread-08",
+    "timestamp": "2026-02-11T15:33:56.708Z",
+    "version": "v2",
+    "line": 86,
+    "body": "We may have misunderstood the initial comment. We thought you meant that people would be disqualified as soon as these rules were approved.\n\nTo be clear we don't think these rules should be applied retroactively, since there was no forewarning to individuals that they would change.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-070",
+    "author": "stakeholder-a",
+    "thread_id": "thread-09",
+    "timestamp": "2026-02-09T13:46:11.451Z",
+    "version": "v2",
+    "line": 123,
+    "body": "Suggested addition: failing to support an Executive Vote that contains Atlas-approved contents -- an AD is expected to have alignment with the Atlas even if they voted against an edit, if it is approved they are expected to support it.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-071",
+    "author": "editor",
+    "thread_id": "thread-09",
+    "timestamp": "2026-02-10T17:57:49.761Z",
+    "version": "v2",
+    "line": 123,
+    "body": "Added below.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-072",
+    "author": "stakeholder-b",
+    "thread_id": "thread-09",
+    "timestamp": "2026-02-11T15:30:15.443Z",
+    "version": "v2",
+    "line": 123,
+    "body": "editor It may be sensible to add a small qualifier. For example, \"that only contains content already approved in the Atlas and does not fail spell validation;\"",
+    "status": "resolved"
+  },
+  {
+    "id": "c-073",
+    "author": "editor",
+    "thread_id": "thread-09",
+    "timestamp": "2026-02-11T15:33:41.515Z",
+    "version": "v2",
+    "line": 123,
+    "body": "stakeholder-b Added!",
+    "status": "resolved"
+  },
+  {
+    "id": "c-074",
+    "author": "stakeholder-c",
+    "thread_id": "thread-10",
+    "timestamp": "2026-02-08T19:06:47.868Z",
+    "version": "v2",
+    "line": 66,
+    "body": "Needs clarification: If an Aligned Delegate has no tokens delegated to them, are they still expected to post on the forum? Also, when do the voting requirements start -- (1) when the application is submitted on the forum, (2) when a facilitator recognizes them, (3) when their profile goes live on the voting portal, or (4) when they first receive delegated tokens?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-075",
+    "author": "stakeholder-a",
+    "thread_id": "thread-10",
+    "timestamp": "2026-02-09T13:36:56.280Z",
+    "version": "v2",
+    "line": 66,
+    "body": "In practice we apply some leeway to this.\n\nIf they've posted their application and started voting before we recognize them, we usually count those votes, but we wouldn't necessarily reduce participation score if they haven't voted in the gap between voting and recognition.\n\n2 + 3 happen at the same time in practice.\n\n4. The portal blocks voting without any delegated tokens, we discount votes where no tokens were delegated to an AD.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-076",
+    "author": "editor",
+    "thread_id": "thread-10",
+    "timestamp": "2026-02-10T17:20:44.520Z",
+    "version": "v2",
+    "line": 66,
+    "body": "Added paragraph below to clarify.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-077",
+    "author": "reviewer-a",
+    "thread_id": "thread-11",
+    "timestamp": "2026-02-12T07:16:17.738Z",
+    "version": "v2",
+    "line": 70,
+    "body": "Are we saying here that if the AD is recognised but have not yet any tokens delegated to them, they don't need to participate AND if they have had tokens delegated to them but all are withdrawn, then they no longer need to vote?\n\nIf so, could this be a bit smoother? Like \"The participation requirement is only applicable if the Aligned Delegates have tokens delegated to their delegate contract.\" editor",
+    "status": "resolved"
+  },
+  {
+    "id": "c-078",
+    "author": "editor",
+    "thread_id": "thread-11",
+    "timestamp": "2026-02-12T14:06:51.262Z",
+    "version": "v2",
+    "line": 70,
+    "body": "reviewer-a Just that any vote where they don't have tokens is not counted. But if you did have tokens for a vote and then later no longer had tokens delegated to you that vote still counts against you.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-079",
+    "author": "editor",
+    "thread_id": "thread-11",
+    "timestamp": "2026-02-12T16:23:07.893Z",
+    "version": "v2",
+    "line": 70,
+    "body": "Reworded.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-080",
+    "author": "stakeholder-b",
+    "thread_id": "thread-12",
+    "timestamp": "2026-02-10T17:31:20.006Z",
+    "version": "v2",
+    "line": null,
+    "body": "Abstaining in this and subsequent text means voting for the \"Abstain\" option, not neglecting to vote entirely, correct? Should this be more clear?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-081",
+    "author": "editor",
+    "thread_id": "thread-12",
+    "timestamp": "2026-02-10T18:05:09.675Z",
+    "version": "v2",
+    "line": null,
+    "body": "Tried to clarify. See what you think.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-082",
+    "author": "stakeholder-b",
+    "thread_id": "thread-12",
+    "timestamp": "2026-02-10T18:51:18.173Z",
+    "version": "v2",
+    "line": null,
+    "body": "Excellent!",
+    "status": "resolved"
+  },
+  {
+    "id": "c-083",
+    "author": "reviewer-a",
+    "thread_id": "thread-13",
+    "timestamp": "2026-02-12T07:21:13.339Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Uncertainty of what? I assume that we are referring back to that they lack sufficient expertise. But this sentence seems a bit vague? editor",
+    "status": "resolved"
+  },
+  {
+    "id": "c-084",
+    "author": "editor",
+    "thread_id": "thread-13",
+    "timestamp": "2026-02-12T14:10:58.467Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Uncertainty about whether these proposals are good ideas.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-085",
+    "author": "editor",
+    "thread_id": "thread-13",
+    "timestamp": "2026-02-12T16:22:58.792Z",
+    "version": "v2",
+    "line": 78,
+    "body": "Just changed it to mirror the language above.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-086",
+    "author": "reviewer-a",
+    "thread_id": "thread-14",
+    "timestamp": "2026-02-12T08:56:23.525Z",
+    "version": "v2",
+    "line": 108,
+    "body": "Is this a different list than the formal warned list of ADs in the existing Atlas? How do they interact? editor",
+    "status": "resolved"
+  },
+  {
+    "id": "c-087",
+    "author": "stakeholder-a",
+    "thread_id": "thread-14",
+    "timestamp": "2026-02-12T12:09:23.151Z",
+    "version": "v2",
+    "line": 108,
+    "body": "That list is for all Alignment Conservers rather than just ADs, but it may be worth just scrapping at this point if we're adopting this new system. We don't see a scenario where we would ever warn a Facilitator rather than immediate offboarding due to the risks inherent in the position.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-088",
+    "author": "editor",
+    "thread_id": "thread-14",
+    "timestamp": "2026-02-12T17:39:01.382Z",
+    "version": "v2",
+    "line": 108,
+    "body": "Added those documents to the edit above. Removed the document tree about warnings and added a new document pointing the graduated response framework to link the more general Alignment Conserver process to the more specific one for Aligned Delegates.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-089",
+    "author": "stakeholder-c",
+    "thread_id": "thread-15",
+    "timestamp": "2026-02-08T19:23:29.907Z",
+    "version": "v2",
+    "line": 136,
+    "body": "For the Voting Estoppel Rule, I think it's important to distinguish between understanding what the change does and understanding why the change is being made. The current language could prompt a lot of questions, creating frustration and wasting resources. This difference should be clear, I think. And add a safe harbor for materially misleading proposal text (there might be a contradiction with language stated elsewhere in the Atlas) and newly discovered critical facts.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-090",
+    "author": "stakeholder-b",
+    "thread_id": "thread-15",
+    "timestamp": "2026-02-10T17:40:07.377Z",
+    "version": "v2",
+    "line": 136,
+    "body": "From my perspective, the rule as written already only concerns itself with what changes are made, not why changes are made.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-091",
+    "author": "editor",
+    "thread_id": "thread-15",
+    "timestamp": "2026-02-10T18:00:11.905Z",
+    "version": "v2",
+    "line": 136,
+    "body": "Added paragraph below regarding safe harbor concept.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-092",
+    "author": "reviewer-a",
+    "thread_id": "thread-16",
+    "timestamp": "2026-02-12T07:19:20.082Z",
+    "version": "v2",
+    "line": 72,
+    "body": "Do we need the quotation marks here editor?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-093",
+    "author": "editor",
+    "thread_id": "thread-16",
+    "timestamp": "2026-02-12T14:07:20.057Z",
+    "version": "v2",
+    "line": 72,
+    "body": "reviewer-a I think either way is fine but we can remove it.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-094",
+    "author": "stakeholder-b",
+    "thread_id": "thread-17",
+    "timestamp": "2026-02-10T17:32:29.716Z",
+    "version": "v2",
+    "line": 74,
+    "body": "There are typically many changes rather than one core one. Perhaps all that is needed here is \"(s)\".",
+    "status": "resolved"
+  },
+  {
+    "id": "c-095",
+    "author": "editor",
+    "thread_id": "thread-17",
+    "timestamp": "2026-02-10T18:01:49.784Z",
+    "version": "v2",
+    "line": 74,
+    "body": "Done!",
+    "status": "resolved"
+  },
+  {
+    "id": "c-096",
+    "author": "stakeholder-c",
+    "thread_id": "thread-18",
+    "timestamp": "2026-02-08T19:14:07.398Z",
+    "version": "v2",
+    "line": 90,
+    "body": "I think the statement \"Failure by a Ranked Delegate to fulfill this peer-monitoring responsibility is a Tier 1 (Procedural) breach\" is too harsh. Two Ranked Delegates might consider a case noncompliant while the third does not -- similar to how judges can disagree on a ruling. This could easily be interpreted as the third Ranked Delegate failing their duty for not reporting it, which is a dangerous path to go down. More broadly, \"failure to fulfill\" is vague and can be interpreted as \"didn't report what I would have reported.\" Tie compliance to process (submit an assessment when prompted) rather than outcome (agreeing it's noncompliance).",
+    "status": "resolved"
+  },
+  {
+    "id": "c-097",
+    "author": "editor",
+    "thread_id": "thread-18",
+    "timestamp": "2026-02-10T17:33:54.996Z",
+    "version": "v2",
+    "line": 90,
+    "body": "This is now only failure to submit an assessment when prompted which I think addresses your concerns.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-098",
+    "author": "stakeholder-c",
+    "thread_id": "thread-19",
+    "timestamp": "2026-02-08T19:16:30.209Z",
+    "version": "v2",
+    "line": 96,
+    "body": "This statement needs a safety valve: Sometimes it takes time to gather evidence or to speak with the person being accused. It should include something like: \"unless the delay is justified by a reasonable cause.\"",
+    "status": "resolved"
+  },
+  {
+    "id": "c-099",
+    "author": "editor",
+    "thread_id": "thread-19",
+    "timestamp": "2026-02-10T17:38:56.904Z",
+    "version": "v2",
+    "line": 96,
+    "body": "Added document below to address.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-100",
+    "author": "stakeholder-c",
+    "thread_id": "thread-20",
+    "timestamp": "2026-02-08T19:27:20.753Z",
+    "version": "v2",
+    "line": 98,
+    "body": "If any facilitator can raise an allegation that obligates adjudication, this can be weaponized. Consider adding a \"credible evidence\" threshold, or minimum specificity requirements.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-101",
+    "author": "editor",
+    "thread_id": "thread-20",
+    "timestamp": "2026-02-10T17:38:48.268Z",
+    "version": "v2",
+    "line": 98,
+    "body": "Added document below to address.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-102",
+    "author": "stakeholder-a",
+    "thread_id": "thread-21",
+    "timestamp": "2026-02-11T15:11:42.342Z",
+    "version": "v2",
+    "line": null,
+    "body": "Non-blocking nit: should this and the credible evidence document be reframed as Element Annotations?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-103",
+    "author": "editor",
+    "thread_id": "thread-21",
+    "timestamp": "2026-02-11T19:10:44.469Z",
+    "version": "v2",
+    "line": null,
+    "body": "Good suggestion! Revised.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-104",
+    "author": "reviewer-a",
+    "thread_id": "thread-22",
+    "timestamp": "2026-02-12T08:45:47.213Z",
+    "version": "v2",
+    "line": null,
+    "body": "We are not using this term in the target document. We are talking about acting swiftly. I think this annotation needs to be rewritten editor",
+    "status": "resolved"
+  },
+  {
+    "id": "c-105",
+    "author": "editor",
+    "thread_id": "thread-22",
+    "timestamp": "2026-02-12T16:27:06.475Z",
+    "version": "v2",
+    "line": null,
+    "body": "Changed.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-106",
+    "author": "stakeholder-a",
+    "thread_id": "thread-23",
+    "timestamp": "2026-02-09T13:43:49.301Z",
+    "version": "v2",
+    "line": 102,
+    "body": "Should we have a record of breaches somewhere to assist record keeping? Similar to the existing formal warning section?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-107",
+    "author": "editor",
+    "thread_id": "thread-23",
+    "timestamp": "2026-02-10T17:49:07.934Z",
+    "version": "v2",
+    "line": 102,
+    "body": "Added Active Data document below.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-108",
+    "author": "stakeholder-c",
+    "thread_id": "thread-24",
+    "timestamp": "2026-02-08T19:24:56.087Z",
+    "version": "v2",
+    "line": 110,
+    "body": "A second Tier 1 after a notice becomes Tier 2, and any breach after a Tier 2 warning becomes immediate derecognition regardless of severity. Without a time window or expiry, minor mistakes over a long period can eventually end even the best AD. This might not be the intent.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-109",
+    "author": "editor",
+    "thread_id": "thread-24",
+    "timestamp": "2026-02-10T17:51:39.898Z",
+    "version": "v2",
+    "line": 110,
+    "body": "Added 12 month expiration date for Tier 1 breaches and 24 month expiration date for Tier 2 breaches.",
+    "status": "resolved"
+  },
+  {
+    "id": "c-110",
+    "author": "editor",
+    "thread_id": "thread-25",
+    "timestamp": "2026-02-13T23:37:02.797Z",
+    "version": "v3",
+    "line": 45,
+    "body": "Removed the subdocument here regarding a Tier 2 breach being a basis of immediate derecognition since we are removing the old Tier 2 breach. Slightly generalized this section since we no longer have a specific difference in enforcement standards in this period -- left the concept in place as a placeholder that can be developed further.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-111",
+    "author": "editor",
+    "thread_id": "thread-25",
+    "timestamp": "2026-02-15T04:38:22.701Z",
+    "version": "v3",
+    "line": 45,
+    "body": "Changing so that a Tier 1 breach during the probationary period results in immediate derecognition based on feedback from reviewer-b.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-112",
+    "author": "editor",
+    "thread_id": "thread-26",
+    "timestamp": "2026-02-13T23:39:16.682Z",
+    "version": "v3",
+    "line": 136,
+    "body": "stakeholder-a stakeholder-b Changing this to two prior notices since we are going directly to derecognition.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-113",
+    "author": "editor",
+    "thread_id": "thread-27",
+    "timestamp": "2026-02-13T23:48:09.311Z",
+    "version": "v3",
+    "line": 142,
+    "body": "stakeholder-a stakeholder-b Moved this to the higher category of breach.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-114",
+    "author": "editor",
+    "thread_id": "thread-28",
+    "timestamp": "2026-02-13T23:48:28.019Z",
+    "version": "v3",
+    "line": 154,
+    "body": "stakeholder-a stakeholder-b Moved good faith concept here.",
+    "status": "unresolved"
+  },
+  {
+    "id": "c-115",
+    "author": "reviewer-a",
+    "thread_id": "thread-29",
+    "timestamp": "2026-02-12T08:57:23.925Z",
+    "version": "v2",
+    "line": null,
+    "body": "the*?",
+    "status": "resolved"
+  },
+  {
+    "id": "c-116",
+    "author": "stakeholder-d",
+    "thread_id": "thread-30",
+    "timestamp": "2026-02-12T10:30:00.000Z",
+    "version": "v3",
+    "line": null,
+    "body": "How will the 75% voting participation threshold be calculated during the transition period? Delegates who were recognized under the old system may not have been tracking their participation rate. Is there a grace period or does the clock start from when these rules take effect?",
+    "status": "unresolved"
+  }
+]

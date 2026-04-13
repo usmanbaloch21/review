@@ -1,0 +1,37 @@
+[
+  {
+    "id": "issue-01",
+    "type": "synthesized_issue",
+    "title": "Enforcement proportionality",
+    "summary": "Multiple threads across both internal and external review converge on the question of whether the graduated response framework is appropriately calibrated. Stakeholder-c raised that breach escalation without time windows could end even the best delegate over minor long-term mistakes. Reviewer-a raised questions about the practical enforceability of peer monitoring obligations and the risk of creating perverse incentives, and noted that the new Communication Responsibilities standard would require clearer implementation guidance given current delegate practices. The elimination of the original Tier 2 (Conduct) category was driven by stakeholder feedback that the middle tier was unnecessary, collapsing the system from three tiers to two. The probationary period severity was also debated and remains under discussion.",
+    "status": "partially-resolved",
+    "source_threads": ["thread-04", "thread-08", "thread-18", "thread-24", "thread-25"],
+    "resolution": "Time windows added (12 months for Tier 1 notices), Tier 2 category eliminated, peer monitoring reframed as process-based (submit assessment when prompted) rather than outcome-based (agree it's noncompliance). Probationary period still under discussion."
+  },
+  {
+    "id": "task-01",
+    "type": "follow_up_task",
+    "title": "Define what constitutes adequate vote explanation under new standards",
+    "description": "Reviewer-a observed that current delegate vote explanations vary significantly in quality and that many would not meet the bar described in the new Communication Responsibilities standard, which requires demonstrating understanding of core mechanisms, articulating a reasoned basis, and addressing substantive aspects. Implementation guidance is needed: what does a minimally compliant vote explanation look like, and what is the transition plan for existing delegates before enforcement begins?",
+    "status": "open",
+    "priority": "high",
+    "source_threads": ["thread-04", "thread-05"],
+    "source_comments": ["c-034", "c-048"]
+  },
+  {
+    "id": "decision-01",
+    "type": "decision_record",
+    "title": "Tier 2 (Conduct) breach category eliminated",
+    "decision": "The original three-tier graduated response system (Tier 1 Procedural, Tier 2 Conduct, Tier 3 Integrity) was collapsed to two tiers (Tier 1 Procedural, Tier 2 Integrity). The middle 'Conduct' tier was removed entirely. Items previously in Tier 2 were either elevated to Tier 2 (Integrity) -- resulting in immediate derecognition -- or absorbed into the Tier 1 process. The escalation path changed: instead of Tier 1 warning -> Tier 2 warning -> derecognition, it became Tier 1 notice (expires after 12 months) -> two active Tier 1 notices triggers Tier 2 -> immediate derecognition.",
+    "status": "accepted",
+    "source_threads": ["thread-01", "thread-08", "thread-24", "thread-25", "thread-09"],
+    "participants": ["editor", "reviewer-b", "stakeholder-a", "stakeholder-b"],
+    "key_timestamps": {
+      "stakeholder_feedback": "2026-02-11T15:27:33.068Z",
+      "escalation_to_reviewer_b": "2026-02-11T17:36:13.490Z",
+      "reviewer_b_request": "2026-02-13T13:50:30.064Z",
+      "reviewer_b_approval": "2026-02-13T23:08:53.842Z",
+      "implementation": "2026-02-13T23:56:00.886Z"
+    }
+  }
+]
